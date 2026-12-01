@@ -196,7 +196,9 @@ n "Assembly"
 #The assembly provided by author %(oligomeric_author)s.
 ;%(assembly_info)s
 
-Please login to your deposition session and visit the Assembly Review page to verify the annotated assemblies in 3D.
+Please login to your deposition session and visit the "Display" page under the "Review" section to verify the annotated assemblies in 3D.
+
+The first assembly is shown by default. Use the menu on the right side of the 3D Viewer to switch between assemblies.
 ;
 ? ? ?
 #;PDB policy requires that the position of each chain in the asymmetric unit be identical to the position of an
